@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Billets de cinéma — Projet 38</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Billets de cinéma</h1>
+    <p>Projet 38 · API sur le port 6038 · inspiré de isurumb/online-movie-ticket-booking-system</p>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Ajouter un élément</h2>
+      <form id="form">
+      <label>Titre
+        <input name="titre" type="text" step="any" required>
+      </label>
+      <label>Date (AAAA-MM-JJ)
+        <input name="date" type="text" step="any" required>
+      </label>
+      <label>Lieu
+        <input name="lieu" type="text" step="any" required>
+      </label>
+      <label>Participants
+        <input name="participants" type="number" step="any" required>
+      </label>
+        <button type="submit">Ajouter</button>
+      </form>
+      <p id="message" class="message"></p>
+    </section>
+    <section class="card">
+      <h2>Rechercher</h2>
+      <input id="recherche" placeholder="Mot-clé…">
+    </section>
+    <section class="card">
+      <h2>Éléments (<span id="compte">0</span>)</h2>
+      <table>
+        <thead><tr>
+      <th>Titre</th>
+      <th>Date (AAAA-MM-JJ)</th>
+      <th>Lieu</th>
+      <th>Participants</th>
+          <th>Actions</th>
+        </tr></thead>
+        <tbody id="corps"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
